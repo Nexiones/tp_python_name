@@ -1,0 +1,31 @@
+Exercice 1
+Q1 : Module chargé
+
+Exercice 2
+Q2 : 1
+
+Exercice 3
+Q2 : A	
+     B
+     C
+
+Q3 : A
+     B 
+
+Q4 : C'est pareil la console affiche : A
+				       B
+
+Exercice 4
+Q5 : A1
+     A3
+
+Q6 : B1
+     A1
+     B3
+     B2
+     A2
+
+Q7 : B1
+     A1
+     B2
+     A2
